@@ -1,6 +1,6 @@
 # AI Scam Case Investigator
 
-[![CI](https://github.com/OWNER/AI_ScamCase_Investigator/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/AI_ScamCase_Investigator/actions/workflows/ci.yml)
+[![CI](https://github.com/Santhosh-025/AI_ScamCase_Investigator/actions/workflows/ci.yml/badge.svg)](https://github.com/Santhosh-025/AI_ScamCase_Investigator/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-blue)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-336791)
@@ -73,7 +73,7 @@ PostgreSQL 16 + pgvector
 
 ### 1. Clone & Configure Environment
 ```bash
-git clone https://github.com/<your-username>/AI_ScamCase_Investigator.git
+git clone https://github.com/Santhosh-025/AI_ScamCase_Investigator.git
 cd AI_ScamCase_Investigator
 cp .env.example .env
 ```
