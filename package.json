@@ -1,0 +1,26 @@
+{
+  "name": "ai-scamcase-investigator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Scam Case Investigator - Full-stack multimodal scam evidence investigation workspace with pgvector, tool-calling AI routing, and domain/UPI forensics.",
+  "workspaces": [
+    "packages/shared",
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=server run dev",
+    "dev:web": "npm --workspace=web run dev",
+    "build:shared": "npm --workspace=packages/shared run build",
+    "build:server": "npm --workspace=server run build",
+    "build:web": "npm --workspace=web run build",
+    "build": "npm run build:shared && npm run build:server && npm run build:web",
+    "typecheck": "npm --workspace=packages/shared run typecheck && npm --workspace=server run typecheck && npm --workspace=web run typecheck",
+    "db:migrate": "npm --workspace=server run db:migrate",
+    "db:seed": "npm --workspace=server run db:seed",
+    "test": "npm --workspace=server run test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
